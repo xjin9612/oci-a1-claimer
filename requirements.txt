@@ -762,9 +762,9 @@ multidict==7.1.0 \
     # via
     #   aiohttp
     #   yarl
-oci==2.194.0 \
-    --hash=sha256:309787eb324c24a5ddc35d67e29f116c7b66a7bc91bb6faac94682793e1c5016 \
-    --hash=sha256:a598016aaf368689304927daac1c79e2f41ecfa62c92a91cd6d70d017c0f2af4
+oci==2.195.0 \
+    --hash=sha256:1e98cbf8af7ee0025ca9335bfb3e2303500928f22935327764d5337edd72079f \
+    --hash=sha256:791e8cc7ad6045adf7381c498b4e1ed11ba60f6141a5103385669da3f88f915b
     # via -r requirements.in
 propcache==0.5.4 \
     --hash=sha256:004e685b315646c410771836e72a44f143bbe624f29653a42687815069a303d5 \
