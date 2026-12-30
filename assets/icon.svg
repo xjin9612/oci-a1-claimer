@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>oci-a1-claimer</title>
+  <rect width="256" height="256" rx="56" fill="#1B7A8E"/>
+  <rect x="24" y="28" width="54" height="200" rx="14" fill="#FFF6E3"/>
+  <rect x="32" y="37" width="38" height="54" rx="9" fill="#0B1720"/>
+  <path d="M43 53 H59 M43 64 H59" stroke="#7FB3C2" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="57" cy="76" r="3.5" fill="#7FB3C2"/>
+  <rect x="32" y="101" width="38" height="54" rx="9" fill="#0B1720"/>
+  <rect x="37" y="106" width="28" height="44" rx="5" fill="#FFCB45"/>
+  <path d="M43 117 H59 M43 128 H59" stroke="#0B1720" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="57" cy="140" r="3.5" fill="#0B1720"/>
+  <rect x="32" y="165" width="38" height="54" rx="9" fill="#0B1720"/>
+  <path d="M43 181 H59 M43 192 H59" stroke="#7FB3C2" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="57" cy="204" r="3.5" fill="#7FB3C2"/>
+  <path d="M86 116 A15 15 0 0 1 86 140" fill="none" stroke="#FFCB45" stroke-width="5" stroke-linecap="round"/>
+  <path d="M146.7 101.5 C158.8 70.5 191.4 53.3 227.6 58.5 C215.5 67.1 211.2 75.7 213.8 84.3 C220.7 83.4 227.6 86.9 233.6 93.8 C219.0 98.9 208.6 113.5 203.5 137.6 L169.1 134.2 Z" fill="#FFCB45"/>
+  <path d="M144.5 141.1 C114.4 156.2 102.8 183.7 119.7 205.7 L154.5 193.3 L164.5 154.8 Z" fill="#FFF6E3"/>
+  <path d="M103.7 123.8 L138.1 108.4 C145.0 98.0 157.0 92.9 169.9 93.8 C188.0 94.6 200.0 106.7 201.8 125.6 C216.1 154.8 200.5 196.1 160.1 211.2 L101.3 233.2 C93.9 236.0 89.5 231.9 92.9 227.1 L115.0 203.0 C144.0 194.7 162.6 165.8 142.8 141.1 L103.7 129.0 C100.3 128.2 100.3 125.6 103.7 123.8 Z" fill="#0B1720"/>
+  <path d="M127.1 172.7 H82 M124.0 190.6 H82" stroke="#0B1720" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="162.2" cy="116.1" r="7.5" fill="#FFF6E3"/>
+</svg>
