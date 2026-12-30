@@ -1,0 +1,22 @@
+# 每月檢查 Python 相依套件（requirements.in / requirements.txt）與 GitHub Actions 的更新，各自合成一個 PR
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7 # 新版發布滿 7 天才提議，避開剛上架就被撤下的惡意版本
+    groups:
+      pip:
+        patterns: ['*']
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ['*']
